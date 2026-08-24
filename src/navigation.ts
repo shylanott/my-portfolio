@@ -20,12 +20,14 @@ export const headerData = {
       href: getPermalink('/contact'),
     },
   ],
-  actions: [{ 
-    text: 'Resume', 
-    href: '/resume.pdf', 
-    target: '_blank',
-    class: 'btn-primary'
-  }],
+  // Resume button — hidden for now, uncomment to restore
+  // actions: [{
+  //   text: 'Resume',
+  //   href: '/resume.pdf',
+  //   target: '_blank',
+  //   class: 'btn-primary'
+  // }],
+  actions: [],
 };
 
 /* export const footerData = {
