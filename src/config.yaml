@@ -1,6 +1,6 @@
 site:
   name: Shyla Nott
-  site: 'https://shylanott.netlify.com'
+  site: 'https://shylanott.netlify.app'
   base: '/'
   trailingSlash: false
 
