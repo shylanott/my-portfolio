@@ -14,6 +14,7 @@ import voterGuideImage from '~/assets/images/voter-guide-2024.jpg';
 import voterGuideImage2022 from '~/assets/images/voter-guide-2022.jpg';
 import calmattersNewsroom from '~/assets/images/calmatters-newsroom.jpg';
 import informationArchitecture from '~/assets/images/information-architecture.jpg';
+import inewsourceNewspack from '~/assets/images/inewsource-newspack.png';
 import headshot from '~/assets/images/nott_headshot_02.jpg';
 
 
@@ -285,7 +286,7 @@ const metadata = {
       },
       {
         title: 'Role:',
-        description: `I built and maintained 10+ Looker dashboards, tracked and monitored KPIs monthly through spreadsheet-based reporting, wrote weekly analytics reports distributed across the organization, and wrote annual analytics reports that informed board meetings and executive decisions.`,
+        description: `I built and maintained 10+ Data Studio dashboards, tracked and monitored KPIs monthly through spreadsheet-based reporting, wrote weekly analytics reports distributed across the organization, and wrote annual analytics reports that informed board meetings and executive decisions.`,
       },
     ]}
     image={{
@@ -332,6 +333,37 @@ const metadata = {
     <Fragment slot="content">
       <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">
         Taxonomy Overhaul
+      </h3>
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-patina-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Content>
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isReversed
+    isAfterContent={true}
+    items={[
+      {
+        title: 'Description:',
+        description: `inewsource, a nonprofit investigative newsroom in San Diego, needed a website that would deepen audience engagement, build reader loyalty and grow digital revenue. Its WordPress site had accumulated years of retrofits and workarounds and had become hard to maintain without a technical team. I led the migration to Newspack, a publishing platform built for news, with a mobile-first redesign, faster load times, larger images and video, and integrations with newsletter, CRM and analytics tools.`,
+      },
+      {
+        title: 'Role:',
+        description: `As project manager, I researched and pitched Newspack and won organizational buy-in, then oversaw strategy, design and content migration. I worked with a contract developer and newsroom leadership, audited the existing site's content, built the content inventory and sitemaps, and created wireframes that became the basis for the visual design and the functional specs for the developers.`,
+      },
+    ]}
+    image={{
+      src: inewsourceNewspack,
+      alt: 'inewsource website redesign',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">
+        Newspack Migration
       </h3>
     </Fragment>
 
